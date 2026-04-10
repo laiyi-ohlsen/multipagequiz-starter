@@ -1,2 +1,0 @@
-# multipagequiz-starter
-# multipagequiz-starter
